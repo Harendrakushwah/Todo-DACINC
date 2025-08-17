@@ -11,12 +11,11 @@ const Stack = createNativeStackNavigator();
 
 export default function App() {
   const [loading, setLoading] = useState(true);
-  const [userToken, setUserToken] = useState("dfuhkjsg");
+  const [userToken, setUserToken] = useState("");
 
   useEffect(() => {
     const checkToken = async () => {
-      // const token = await AsyncStorage.getItem("userToken");
-      const token = 'difuhksjd';
+      const token = await AsyncStorage.getItem("userToken");
       setUserToken(token);
       setLoading(false);
     };

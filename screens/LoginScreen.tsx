@@ -43,7 +43,6 @@ export default function LoginScreen({ setUserToken }: Props) {
       return;
     }
 
-    console.log("Email and password -=-=-", email, password)
     setLoading(true);
     try {
       // const response = await fetch("https://reqres.in/api/login", {
